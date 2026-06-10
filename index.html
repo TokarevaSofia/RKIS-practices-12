@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>KIPE Coffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <a onclick="openPage('main'); return false;" href="#">
+            <img src="assets/img/logo.png" alt="Логотип кофейни" class="logo">
+        </a>
+    </div>
+    <nav>
+        <ul>
+            <li><a onclick="openPage('main'); return false;" href="#">Главная</a></li>
+            <li><a onclick="openPage('coffee'); return false;" href="#">Напитки</a></li>
+            <li><a onclick="openPage('supplements'); return false;" href="#">Добавки</a></li>
+            <li><a onclick="openPage('delivery'); return false;" href="#">Доставка</a></li>
+            <li><a onclick="openPage('main'); setTimeout(toFeedback, 100); return false;" href="#">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+<main id="content"></main>
+
+<footer>
+    <div class="content">
+        <div class="footer__main">
+            <div class="footer_info">Кофейня «KIPE Coffee»<br>ИП Токарева С.В.<br>Все права защищены</div>
+            <div class="footer_social">
+                <p>Мы в социальных сетях</p>
+                <a href="http://vk.com"><img src="assets/img/icons/icon-5.jpg" alt="ВКонтакте" width="50"></a>
+                <a href="http://instagram.com"><img src="assets/img/icons/icon-6.jpg" alt="Instagram" width="50"></a>
+            </div>
+            <div class="footer_menu">
+                <ul>
+                    <li><a onclick="openPage('main'); return false;" href="#">Главная</a>
+                    <li><a onclick="openPage('coffee'); return false;" href="#">Напитки</a></li>
+                    <li><a onclick="openPage('supplements'); return false;" href="#">Добавки</a></li>
+                    <li><a onclick="openPage('delivery'); return false;" href="#">Доставка</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer_add">
+            При создании учебного сайта использовались изображения с портала <a href="https://pixabay.com/ru/">pixabay.com</a>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/img/script/async.js"></script>
+</body>
+</html>
